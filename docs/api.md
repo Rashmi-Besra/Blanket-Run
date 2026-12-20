@@ -1,4 +1,4 @@
-# Blanket Run — Data Model & API Contract
+# Blanket Run - Data Model & API Contract
 
 > **One-line promise:** Nobody’s blankets get double-booked or delivered to the wrong place.
 
